@@ -6,142 +6,120 @@
     "user_ratings_total": 87,
     "url": "https://maps.google.com/?cid=14977958981053773710",
     "regularOpeningHours": {
-      "openNow": true,
+      "open_now": false,
       "periods": [
         {
-          "open": {
-            "day": 0,
-            "hour": 7,
-            "minute": 30
-          },
           "close": {
             "day": 0,
-            "hour": 14,
-            "minute": 30
+            "time": "1430"
+          },
+          "open": {
+            "day": 0,
+            "time": "0730"
           }
         },
         {
-          "open": {
-            "day": 1,
-            "hour": 7,
-            "minute": 0
-          },
           "close": {
             "day": 1,
-            "hour": 14,
-            "minute": 0
-          }
-        },
-        {
+            "time": "1400"
+          },
           "open": {
             "day": 1,
-            "hour": 16,
-            "minute": 0
-          },
+            "time": "0700"
+          }
+        },
+        {
           "close": {
             "day": 1,
-            "hour": 19,
-            "minute": 30
+            "time": "1930"
+          },
+          "open": {
+            "day": 1,
+            "time": "1600"
           }
         },
         {
-          "open": {
-            "day": 2,
-            "hour": 7,
-            "minute": 0
-          },
           "close": {
             "day": 2,
-            "hour": 14,
-            "minute": 0
-          }
-        },
-        {
+            "time": "1400"
+          },
           "open": {
             "day": 2,
-            "hour": 16,
-            "minute": 0
-          },
+            "time": "0700"
+          }
+        },
+        {
           "close": {
             "day": 2,
-            "hour": 19,
-            "minute": 30
+            "time": "1930"
+          },
+          "open": {
+            "day": 2,
+            "time": "1600"
           }
         },
         {
-          "open": {
-            "day": 4,
-            "hour": 7,
-            "minute": 0
-          },
           "close": {
             "day": 4,
-            "hour": 14,
-            "minute": 0
-          }
-        },
-        {
+            "time": "1400"
+          },
           "open": {
             "day": 4,
-            "hour": 16,
-            "minute": 0
-          },
+            "time": "0700"
+          }
+        },
+        {
           "close": {
             "day": 4,
-            "hour": 19,
-            "minute": 30
+            "time": "1930"
+          },
+          "open": {
+            "day": 4,
+            "time": "1600"
           }
         },
         {
-          "open": {
-            "day": 5,
-            "hour": 7,
-            "minute": 0
-          },
           "close": {
             "day": 5,
-            "hour": 14,
-            "minute": 0
+            "time": "1400"
+          },
+          "open": {
+            "day": 5,
+            "time": "0700"
           }
         },
         {
-          "open": {
-            "day": 5,
-            "hour": 16,
-            "minute": 0
-          },
           "close": {
             "day": 5,
-            "hour": 19,
-            "minute": 30
+            "time": "1930"
+          },
+          "open": {
+            "day": 5,
+            "time": "1600"
           }
         },
         {
-          "open": {
-            "day": 6,
-            "hour": 7,
-            "minute": 0
-          },
           "close": {
             "day": 6,
-            "hour": 14,
-            "minute": 0
+            "time": "1400"
+          },
+          "open": {
+            "day": 6,
+            "time": "0700"
           }
         },
         {
-          "open": {
-            "day": 6,
-            "hour": 16,
-            "minute": 0
-          },
           "close": {
             "day": 6,
-            "hour": 19,
-            "minute": 30
+            "time": "1930"
+          },
+          "open": {
+            "day": 6,
+            "time": "1600"
           }
         }
       ],
-      "weekdayDescriptions": [
+      "weekday_text": [
         "lunedì: 07:00–14:00, 16:00–19:30",
         "martedì: 07:00–14:00, 16:00–19:30",
         "mercoledì: Chiuso",
@@ -149,269 +127,11 @@
         "venerdì: 07:00–14:00, 16:00–19:30",
         "sabato: 07:00–14:00, 16:00–19:30",
         "domenica: 07:30–14:30"
-      ],
-      "nextCloseTime": "2026-11-30T18:30:00Z"
+      ]
     },
-    "specialOpeningHours": null,
-    "currentOpeningHours": {
-      "openNow": true,
-      "periods": [
-        {
-          "open": {
-            "day": 0,
-            "hour": 7,
-            "minute": 30,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 6
-            }
-          },
-          "close": {
-            "day": 0,
-            "hour": 14,
-            "minute": 30,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 6
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 1,
-            "hour": 7,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 11,
-              "day": 30
-            }
-          },
-          "close": {
-            "day": 1,
-            "hour": 14,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 11,
-              "day": 30
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 1,
-            "hour": 16,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 11,
-              "day": 30
-            }
-          },
-          "close": {
-            "day": 1,
-            "hour": 19,
-            "minute": 30,
-            "date": {
-              "year": 2026,
-              "month": 11,
-              "day": 30
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 2,
-            "hour": 7,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 1
-            }
-          },
-          "close": {
-            "day": 2,
-            "hour": 14,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 1
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 2,
-            "hour": 16,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 1
-            }
-          },
-          "close": {
-            "day": 2,
-            "hour": 19,
-            "minute": 30,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 1
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 4,
-            "hour": 7,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 3
-            }
-          },
-          "close": {
-            "day": 4,
-            "hour": 14,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 3
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 4,
-            "hour": 16,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 3
-            }
-          },
-          "close": {
-            "day": 4,
-            "hour": 19,
-            "minute": 30,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 3
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 5,
-            "hour": 7,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 4
-            }
-          },
-          "close": {
-            "day": 5,
-            "hour": 14,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 4
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 5,
-            "hour": 16,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 4
-            }
-          },
-          "close": {
-            "day": 5,
-            "hour": 19,
-            "minute": 30,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 4
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 6,
-            "hour": 7,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 5
-            }
-          },
-          "close": {
-            "day": 6,
-            "hour": 14,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 5
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 6,
-            "hour": 16,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 5
-            }
-          },
-          "close": {
-            "day": 6,
-            "hour": 19,
-            "minute": 30,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 5
-            }
-          }
-        }
-      ],
-      "weekdayDescriptions": [
-        "lunedì: 07:00–14:00, 16:00–19:30",
-        "martedì: 07:00–14:00, 16:00–19:30",
-        "mercoledì: Chiuso",
-        "giovedì: 07:00–14:00, 16:00–19:30",
-        "venerdì: 07:00–14:00, 16:00–19:30",
-        "sabato: 07:00–14:00, 16:00–19:30",
-        "domenica: 07:30–14:30"
-      ],
-      "nextCloseTime": "2026-11-30T18:30:00Z"
-    }
+    "specialOpeningHours": null
   },
-  "lastFetched": "2026-11-30T11:40:41.098Z",
+  "lastFetched": "2026-12-01T19:22:47.656Z",
   "reviews": [
     {
       "author_name": "Nene Tsuchida",
@@ -441,21 +161,21 @@
       "language": "it"
     },
     {
-      "author_name": "Raffaella Mendola",
-      "rating": 1,
-      "text": "Stamattina mi sono recata in questo panificio per acquistare mezzo kilo di pane, al momento di pagare €3,70 mi sono altamente stupita perché un pane di farina di semola a quasi 8€ al kilo è eccessivo ed improponibile.\nL ho fatto notare all'addetta alla vendita la quale ha risposto con atteggiamento indispettito e scortese fino al punto da dirle basta.\nÈ assurdo sia il costo che l'atteggiamento della commessa.\nÈ stata la mia prima volta che sono entrata in questo esercizio commerciale e sarà anche l ultima",
-      "relative_time_description": "6 mesi fa",
-      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLKp2tw5Xo9vpU4WvXjD6uWHrS6DNvIqqWzUCDkYkR6Elif3UZn=s128-c0x00000000-cc-rp-mo",
-      "time": 1780398436,
-      "language": "it"
-    },
-    {
       "author_name": "Lorena Guzzio",
       "rating": 5,
       "text": "Vi consiglio tantissimo di passare da qui ed assaggiare le loro specialità. Prodotti di altissima qualità e speciali. Trovate tantissime cose buonissime dai dolci, alla rosticceria, al pane e ai biscotti. Se cervo qualità oltre alla bontà siete nel posto giusto",
       "relative_time_description": "5 mesi fa",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJFKao98ZvIn7Jcd4zSHYwTjC17-5g9DB6-QARGa8XrijdXbQ=s128-c0x00000000-cc-rp-mo",
       "time": 1780609333,
+      "language": "it"
+    },
+    {
+      "author_name": "michela comba",
+      "rating": 5,
+      "text": "In questa pasticceria c'è l'imbarazzo della scelta per sfogliati e dolci tipici siciliani. Qualità eccellente dei prodotti e gusto incredibile. Abbiamo provato un croissant doppia cottura e una brioche: buonissimi e generosamente ripieni di crema uno al cioccolato e l'altro nocciole. Torneremo sicuramente per provare altre brioches, cornetti e biscotti e magari anche una delle splendide torte in vetrina.",
+      "relative_time_description": "7 mesi fa",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUOfi3hW6GkhIrS5oM2mMNtulOOhPYO_pMfN7MsvkxlxX5esIiK=s128-c0x00000000-cc-rp-mo",
+      "time": 1776961976,
       "language": "it"
     }
   ]
