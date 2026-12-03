@@ -131,7 +131,7 @@
     },
     "specialOpeningHours": null
   },
-  "lastFetched": "2026-12-01T19:22:47.656Z",
+  "lastFetched": "2026-12-03T00:32:58.407Z",
   "reviews": [
     {
       "author_name": "Nene Tsuchida",
@@ -155,18 +155,9 @@
       "author_name": "Ileana",
       "rating": 5,
       "text": "Ragazzi che dire a questo locale??\nMERAVIGLIOSO!!!\nUn punto fondamentale per Cefalù\nDal pane fatto da loro sempre con farine diverse e con mille novità, alla pasticceria che è qualcosa di UNICO\nNoi ormai siamo in fissa con questo posto.\nAbbiamo scelto loro per la nostra torta nuziale e per il buffet dei dolci per il giorno del nostro matrimonio e credetemi ci hanno stupito, tutti hanno fatto i complimenti\nIo consiglierei questo posto e questa arte milioni di volte\nGrazie ragazzi, continuate cosi",
-      "relative_time_description": "5 mesi fa",
+      "relative_time_description": "6 mesi fa",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIWyYdfEZQxIKQPO4lZigi7IVgRfFIN-v2krJsVLH_A7ZGENg=s128-c0x00000000-cc-rp-mo",
       "time": 1780608669,
-      "language": "it"
-    },
-    {
-      "author_name": "Lorena Guzzio",
-      "rating": 5,
-      "text": "Vi consiglio tantissimo di passare da qui ed assaggiare le loro specialità. Prodotti di altissima qualità e speciali. Trovate tantissime cose buonissime dai dolci, alla rosticceria, al pane e ai biscotti. Se cervo qualità oltre alla bontà siete nel posto giusto",
-      "relative_time_description": "5 mesi fa",
-      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJFKao98ZvIn7Jcd4zSHYwTjC17-5g9DB6-QARGa8XrijdXbQ=s128-c0x00000000-cc-rp-mo",
-      "time": 1780609333,
       "language": "it"
     },
     {
@@ -176,6 +167,15 @@
       "relative_time_description": "7 mesi fa",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUOfi3hW6GkhIrS5oM2mMNtulOOhPYO_pMfN7MsvkxlxX5esIiK=s128-c0x00000000-cc-rp-mo",
       "time": 1776961976,
+      "language": "it"
+    },
+    {
+      "author_name": "Salvatore Bartolone",
+      "rating": 5,
+      "text": "Pasticceria nella parte alta di cefalu'con ottimi dolci tra cui cannoli,baba',bigne' e eccellente frutta realistica tra cui mango e lampone.Ottime anche le torte setteveli,semifreddi,tiramisu'e torte moderne e a tal proposito desideravo una torta particolarmente complessa e i pasticceri sono stati molto disponibili a progettarla e realizzarlacon un eccellente risultato.... bravissimi.Do cinque stelle perche' non posso darne di piu'...",
+      "relative_time_description": "3 mesi fa",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJnCAKuzoZMR4UF0ZWMA8Dl8fEjlBEZRgnoYRM1qChtJJwK=s128-c0x00000000-cc-rp-mo-ba2",
+      "time": 1788019980,
       "language": "it"
     }
   ]
