@@ -131,7 +131,7 @@
     },
     "specialOpeningHours": null
   },
-  "lastFetched": "2026-12-05T10:46:15.913Z",
+  "lastFetched": "2026-12-06T10:26:38.409Z",
   "reviews": [
     {
       "author_name": "Nene Tsuchida",
@@ -152,6 +152,15 @@
       "language": "it"
     },
     {
+      "author_name": "Salvatore Bartolone",
+      "rating": 5,
+      "text": "Pasticceria nella parte alta di cefalu'con ottimi dolci tra cui cannoli,baba',bigne' e eccellente frutta realistica tra cui mango e lampone.Ottime anche le torte setteveli,semifreddi,tiramisu'e torte moderne e a tal proposito desideravo una torta particolarmente complessa e i pasticceri sono stati molto disponibili a progettarla e realizzarlacon un eccellente risultato.... bravissimi.Do cinque stelle perche' non posso darne di piu'...",
+      "relative_time_description": "3 mesi fa",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJnCAKuzoZMR4UF0ZWMA8Dl8fEjlBEZRgnoYRM1qChtJJwK=s128-c0x00000000-cc-rp-mo-ba2",
+      "time": 1788019980,
+      "language": "it"
+    },
+    {
       "author_name": "Ileana",
       "rating": 5,
       "text": "Ragazzi che dire a questo locale??\nMERAVIGLIOSO!!!\nUn punto fondamentale per Cefalù\nDal pane fatto da loro sempre con farine diverse e con mille novità, alla pasticceria che è qualcosa di UNICO\nNoi ormai siamo in fissa con questo posto.\nAbbiamo scelto loro per la nostra torta nuziale e per il buffet dei dolci per il giorno del nostro matrimonio e credetemi ci hanno stupito, tutti hanno fatto i complimenti\nIo consiglierei questo posto e questa arte milioni di volte\nGrazie ragazzi, continuate cosi",
@@ -161,21 +170,12 @@
       "language": "it"
     },
     {
-      "author_name": "michela comba",
-      "rating": 5,
-      "text": "In questa pasticceria c'è l'imbarazzo della scelta per sfogliati e dolci tipici siciliani. Qualità eccellente dei prodotti e gusto incredibile. Abbiamo provato un croissant doppia cottura e una brioche: buonissimi e generosamente ripieni di crema uno al cioccolato e l'altro nocciole. Torneremo sicuramente per provare altre brioches, cornetti e biscotti e magari anche una delle splendide torte in vetrina.",
-      "relative_time_description": "7 mesi fa",
-      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUOfi3hW6GkhIrS5oM2mMNtulOOhPYO_pMfN7MsvkxlxX5esIiK=s128-c0x00000000-cc-rp-mo",
-      "time": 1776961976,
-      "language": "it"
-    },
-    {
-      "author_name": "Salvatore Bartolone",
-      "rating": 5,
-      "text": "Pasticceria nella parte alta di cefalu'con ottimi dolci tra cui cannoli,baba',bigne' e eccellente frutta realistica tra cui mango e lampone.Ottime anche le torte setteveli,semifreddi,tiramisu'e torte moderne e a tal proposito desideravo una torta particolarmente complessa e i pasticceri sono stati molto disponibili a progettarla e realizzarlacon un eccellente risultato.... bravissimi.Do cinque stelle perche' non posso darne di piu'...",
-      "relative_time_description": "3 mesi fa",
-      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJnCAKuzoZMR4UF0ZWMA8Dl8fEjlBEZRgnoYRM1qChtJJwK=s128-c0x00000000-cc-rp-mo-ba2",
-      "time": 1788019980,
+      "author_name": "Raffaella Mendola",
+      "rating": 1,
+      "text": "Stamattina mi sono recata in questo panificio per acquistare mezzo kilo di pane, al momento di pagare €3,70 mi sono altamente stupita perché un pane di farina di semola a quasi 8€ al kilo è eccessivo ed improponibile.\nL ho fatto notare all'addetta alla vendita la quale ha risposto con atteggiamento indispettito e scortese fino al punto da dirle basta.\nÈ assurdo sia il costo che l'atteggiamento della commessa.\nÈ stata la mia prima volta che sono entrata in questo esercizio commerciale e sarà anche l ultima",
+      "relative_time_description": "6 mesi fa",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLKp2tw5Xo9vpU4WvXjD6uWHrS6DNvIqqWzUCDkYkR6Elif3UZn=s128-c0x00000000-cc-rp-mo",
+      "time": 1780398436,
       "language": "it"
     }
   ]
