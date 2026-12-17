@@ -6,7 +6,7 @@
     "user_ratings_total": 87,
     "url": "https://maps.google.com/?cid=14977958981053773710",
     "regularOpeningHours": {
-      "open_now": false,
+      "open_now": true,
       "periods": [
         {
           "close": {
@@ -131,7 +131,7 @@
     },
     "specialOpeningHours": null
   },
-  "lastFetched": "2026-12-16T13:29:52.806Z",
+  "lastFetched": "2026-12-17T08:29:29.526Z",
   "reviews": [
     {
       "author_name": "Nene Tsuchida",
